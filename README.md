@@ -13,7 +13,7 @@ Development: https://github.com/mammos-project/mammos-spindynamics
 
 Documentation: https://mammos-project.github.io/mammos
 
-`mammos-spindynamics` provides functionality related to atomistic spindynamics simulations.
+Atomistic spin-dynamics simulation with UppASD; database of temperature-dependent magnetization.
 
 
 Current build status
@@ -194,6 +194,7 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@adamsmp92](https://github.com/adamsmp92/)
 * [@andrea-petrocchi](https://github.com/andrea-petrocchi/)
 * [@fangohr](https://github.com/fangohr/)
 * [@lang-m](https://github.com/lang-m/)
