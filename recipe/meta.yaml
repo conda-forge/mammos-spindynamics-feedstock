@@ -1,6 +1,5 @@
 {% set name = "mammos-spindynamics" %}
 {% set version = "0.5.0" %}
-{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -22,7 +21,7 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - mammos-entity >=0.12.0
+    - mammos-entity >=0.14.0
     - mammos-units
     - matplotlib-base >=3.10.1
     - numpy
@@ -43,7 +42,7 @@ about:
   home: https://mammos-project.github.io
   summary: Spin dynamics package.
   description: |
-    `mammos-spindynamics` provides functionality related to atomistic spindynamics simulations.
+    Atomistic spin-dynamics simulation with UppASD; database of temperature-dependent magnetization.
   license: MIT
   license_file: LICENSE
   dev_url: https://github.com/mammos-project/mammos-spindynamics
@@ -54,3 +53,4 @@ extra:
     - andrea-petrocchi
     - lang-m
     - fangohr
+    - adamsmp92
