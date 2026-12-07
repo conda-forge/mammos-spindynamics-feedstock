@@ -1,5 +1,5 @@
 {% set name = "mammos-spindynamics" %}
-{% set version = "0.4.0" %}
+{% set version = "0.5.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/mammos_spindynamics-{{ version }}.tar.gz
-  sha256: 96885c5c0c7626c99336aa6ca900b612f687e466ddebda4ca5e2cb738fe96e38
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mammos_spindynamics-{{ version }}.tar.gz
+  sha256: 47945e7a09796aca7fe67051799935eb990d37163ad1a471a9230043aa482550
 
 build:
   noarch: python
